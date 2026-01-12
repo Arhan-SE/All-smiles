@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="All Smiles Dental Clinic - Your trusted partner for comprehensive dental care. Expert dentists, modern technology, and personalized treatment plans.">
+    <meta name="keywords" content="dentist, dental clinic, teeth whitening, dental implants, oral surgery, dental care">
+    <title>All Smiles Dental Clinic - Your Smile's Trusted Care</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="18" fill="#7FD8BE" opacity="0.2"/>
+                        <path d="M20 8C18.5 8 17 9 16 10.5C15.5 11.5 15.5 12.5 15.5 13.5V16C15.5 17 15 17.5 14 18C12 19 11 21 11 23.5C11 27 13.5 30 17 31C18 31.5 19 32 20 32C21 32 22 31.5 23 31C26.5 30 29 27 29 23.5C29 21 28 19 26 18C25 17.5 24.5 17 24.5 16V13.5C24.5 12.5 24.5 11.5 24 10.5C23 9 21.5 8 20 8Z" fill="#7FD8BE"/>
+                        <circle cx="17" cy="22" r="2" fill="white"/>
+                        <circle cx="23" cy="22" r="2" fill="white"/>
+                    </svg>
+                    <span class="logo-text">All Smiles</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#doctors" class="nav-link">Doctors</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="cta-button" onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'})">Get Started</button>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <span class="hero-tag">Happy Dental</span>
+                    <h1 class="hero-title">
+                        Your Smile's<br>
+                        Trusted <span class="highlight">Care</span>
+                    </h1>
+                    <p class="hero-description">
+                        Whether it's a routine visit or a complex procedure, our skilled team ensures your smile stays bright and healthy.
+                    </p>
+                    <div class="hero-cta">
+                        <button class="btn btn-primary" onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'})">Book Online</button>
+                        <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M23 7l-7 5 7 5V7z"/>
+                                <rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+                            </svg>
+                            Video Call
+                        </button>
+                    </div>
+                    <div class="clients-badge">
+                        <div class="client-avatars">
+                            <div class="avatar"></div>
+                            <div class="avatar"></div>
+                            <div class="avatar"></div>
+                        </div>
+                        <div class="client-info">
+                            <strong>25k+</strong>
+                            <span>Clients</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="hero-image-container">
+                        <img src="assets/images/hero-dentist.png" alt="Professional Dentist" class="hero-image">
+                        <div class="hero-badge badge-1">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="#7FD8BE">
+                                <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                            </svg>
+                            <div>
+                                <strong>No 1</strong>
+                                <small>Top Rated Clinic</small>
+                            </div>
+                        </div>
+                        <div class="hero-badge badge-2">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="#7FD8BE">
+                                <path d="M20 8C18.5 8 17 9 16 10.5C15.5 11.5 15.5 12.5 15.5 13.5V16C15.5 17 15 17.5 14 18C12 19 11 21 11 23.5C11 27 13.5 30 17 31"/>
+                            </svg>
+                            <div>
+                                <strong>All Smiles</strong>
+                                <small>Dental Care Clinic</small>
+                            </div>
+                        </div>
+                        <div class="hero-decorations">
+                            <svg class="deco-1" width="100" height="100" viewBox="0 0 100 100">
+                                <path d="M10 50 Q 30 10, 50 50 T 90 50" stroke="#7FD8BE" stroke-width="2" fill="none" opacity="0.3"/>
+                            </svg>
+                            <div class="deco-circle deco-2"></div>
+                            <div class="deco-circle deco-3"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#7FD8BE" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="stat-number" data-target="99">0</h3>
+                    <p class="stat-label">Client Satisfaction Rate</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#7FD8BE" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                            <line x1="9" y1="9" x2="9.01" y2="9"/>
+                            <line x1="15" y1="9" x2="15.01" y2="9"/>
+                        </svg>
+                    </div>
+                    <h3 class="stat-number" data-target="32">0</h3>
+                    <p class="stat-label">Happy Patients Served in Last 5 Years</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#7FD8BE" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <h3 class="stat-number" data-target="25">0</h3>
+                    <p class="stat-label">Years of Excellence Dental Care</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trusted Dental Services for<br>the Whole <span class="highlight-italic">Family</span></h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" onclick="window.location.href='teeth-whitening.html'" style="cursor: pointer;">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="22" fill="#E8F5F2"/>
+                            <path d="M24 14C22 14 20 15.5 19 17.5C18.5 18.8 18.5 20 18.5 21.5V25C18.5 26.5 17.5 27.5 16 28.5C13.5 30 12 33 12 36.5C12 41.5 16 46 21 47.5C22.5 48 23.5 48.5 24 48.5" fill="#7FD8BE"/>
+                            <path d="M24 14C26 14 28 15.5 29 17.5C29.5 18.8 29.5 20 29.5 21.5V25C29.5 26.5 30.5 27.5 32 28.5C34.5 30 36 33 36 36.5C36 41.5 32 46 27 47.5C25.5 48 24.5 48.5 24 48.5" fill="#7FD8BE" opacity="0.6"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Teeth Whitening</h3>
+                    <p class="service-description">Cosmetic treatment to enhance the whiteness of teeth</p>
+                    <a href="teeth-whitening.html" class="service-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="7" y1="17" x2="17" y2="7"/>
+                            <polyline points="7 7 17 7 17 17"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-card" onclick="window.location.href='dental-implant.html'" style="cursor: pointer;">
+                    <div class="service-icon pink">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="22" fill="#FFE8F0"/>
+                            <path d="M24 16L26 22L32 23L28 27L29 33L24 30L19 33L20 27L16 23L22 22L24 16Z" fill="#FF6B9D"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Dental Implant</h3>
+                    <p class="service-description">Surgical placement of artificial tooth roots</p>
+                    <a href="dental-implant.html" class="service-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="7" y1="17" x2="17" y2="7"/>
+                            <polyline points="7 7 17 7 17 17"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-card" onclick="window.location.href='restorative-dentistry.html'" style="cursor: pointer;">
+                    <div class="service-icon green">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="22" fill="#E8F5E9"/>
+                            <rect x="18" y="16" width="12" height="16" rx="2" fill="#66BB6A"/>
+                            <path d="M21 20h6M21 24h6M21 28h6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Teeth Whitening</h3>
+                    <p class="service-description">Restorative procedures to repair cavities and damaged teeth</p>
+                    <a href="restorative-dentistry.html" class="service-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="7" y1="17" x2="17" y2="7"/>
+                            <polyline points="7 7 17 7 17 17"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-card" onclick="window.location.href='oral-surgery.html'" style="cursor: pointer;">
+                    <div class="service-icon purple">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="22" fill="#F3E8FF"/>
+                            <circle cx="24" cy="24" r="10" fill="#9C27B0" opacity="0.8"/>
+                            <circle cx="24" cy="24" r="6" fill="#CE93D8"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Oral Surgery</h3>
+                    <p class="service-description">Restoration options for damaged or missing teeth</p>
+                    <a href="oral-surgery.html" class="service-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="7" y1="17" x2="17" y2="7"/>
+                            <polyline points="7 7 17 7 17 17"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section class="doctors-section" id="doctors">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Qualified Doctors</h2>
+            </div>
+            <div class="doctors-grid">
+                <div class="doctor-card">
+                    <div class="doctor-image-placeholder">
+                        <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                            <circle cx="40" cy="40" r="40" fill="#E8F5F2"/>
+                            <circle cx="40" cy="32" r="12" fill="#7FD8BE"/>
+                            <path d="M20 65C20 55 28 48 40 48C52 48 60 55 60 65" fill="#7FD8BE"/>
+                        </svg>
+                    </div>
+                    <h3 class="doctor-name">Dr. Sarah Johnson</h3>
+                    <p class="doctor-specialty">Orthodontist</p>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-image-placeholder">
+                        <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                            <circle cx="40" cy="40" r="40" fill="#E8F5F2"/>
+                            <circle cx="40" cy="32" r="12" fill="#7FD8BE"/>
+                            <path d="M20 65C20 55 28 48 40 48C52 48 60 55 60 65" fill="#7FD8BE"/>
+                        </svg>
+                    </div>
+                    <h3 class="doctor-name">Dr. Michael Chen</h3>
+                    <p class="doctor-specialty">Periodontist</p>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-image-placeholder">
+                        <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                            <circle cx="40" cy="40" r="40" fill="#E8F5F2"/>
+                            <circle cx="40" cy="32" r="12" fill="#7FD8BE"/>
+                            <path d="M20 65C20 55 28 48 40 48C52 48 60 55 60 65" fill="#7FD8BE"/>
+                        </svg>
+                    </div>
+                    <h3 class="doctor-name">Dr. James Wilson</h3>
+                    <p class="doctor-specialty">Oral Surgeon</p>
+                </div>
+            </div>
+            <div class="view-all">
+                <a href="#" class="view-all-link">View All →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What People Say About Us</h2>
+            </div>
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="testimonial-header">
+                            <div class="testimonial-image-placeholder">
+                                <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                    <circle cx="30" cy="30" r="30" fill="#E8F5F2"/>
+                                    <circle cx="30" cy="24" r="10" fill="#7FD8BE"/>
+                                    <path d="M15 50C15 42 21 36 30 36C39 36 45 42 45 50" fill="#7FD8BE"/>
+                                </svg>
+                            </div>
+                            <div class="testimonial-info">
+                                <h4 class="testimonial-name">John Smith</h4>
+                                <div class="testimonial-rating">
+                                    ★★★★★
+                                </div>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"Absolutely love the care I receive at All Smiles! The staff are professional, the facility is modern, and Dr. Johnson made my teeth whitening experience so comfortable. Highly recommend!"</p>
+                        <span class="testimonial-date">15 June 2024</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="testimonial-header">
+                            <div class="testimonial-image-placeholder">
+                                <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                    <circle cx="30" cy="30" r="30" fill="#FFE8F0"/>
+                                    <circle cx="30" cy="24" r="10" fill="#FF6B9D"/>
+                                    <path d="M15 50C15 42 21 36 30 36C39 36 45 42 45 50" fill="#FF6B9D"/>
+                                </svg>
+                            </div>
+                            <div class="testimonial-info">
+                                <h4 class="testimonial-name">Michelle Harris</h4>
+                                <div class="testimonial-rating">
+                                    ★★★★★
+                                </div>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"Best dental clinic in town! I was nervous about my first appointment, but the team was so welcoming and compassionate. They explained everything clearly and made sure I was comfortable throughout."</p>
+                        <span class="testimonial-date">28 May 2024</span>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-dots" id="sliderDots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 class="section-title">Get in Touch</h2>
+                    <p>Have questions or ready to schedule your appointment? We'd love to hear from you!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7FD8BE" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7FD8BE" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <span>contact@allsmilesdental.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7FD8BE" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>123 Dental Street, Suite 100<br>Healthcare City, HC 12345</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="18" fill="#7FD8BE" opacity="0.2"/>
+                        <path d="M20 8C18.5 8 17 9 16 10.5C15.5 11.5 15.5 12.5 15.5 13.5V16C15.5 17 15 17.5 14 18C12 19 11 21 11 23.5C11 27 13.5 30 17 31C18 31.5 19 32 20 32C21 32 22 31.5 23 31C26.5 30 29 27 29 23.5C29 21 28 19 26 18C25 17.5 24.5 17 24.5 16V13.5C24.5 12.5 24.5 11.5 24 10.5C23 9 21.5 8 20 8Z" fill="#7FD8BE"/>
+                        <circle cx="17" cy="22" r="2" fill="white"/>
+                        <circle cx="23" cy="22" r="2" fill="white"/>
+                    </svg>
+                    <span class="logo-text">All Smiles</span>
+                </div>
+                <p class="footer-text">Your trusted partner in dental care excellence.</p>
+                <p class="footer-copyright">© 2024 All Smiles Dental Clinic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
