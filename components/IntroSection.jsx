@@ -15,7 +15,7 @@ export default function IntroSection({ onComplete }) {
   const canvasContainerRef = useRef(null)
   
   const framesRef = useRef([])
-  const frameCount = 230
+  const frameCount = 250
   
   useEffect(() => {
     let isMounted = true
